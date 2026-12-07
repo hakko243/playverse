@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLAYVERSE — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <a href="profile.html" class="icon-button profile-button" aria-label="Profil">●</a>
+
+      <form class="search" id="searchForm">
+        <span class="search-icon">⌕</span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search..."
+          autocomplete="off"
+        />
+        <img src="logo (1).png" class="search-brand" alt="PLAYVERSE Logo">
+      </form>
+
+      <a href="help.html" class="icon-button help-button" aria-label="Bantuan">?</a>
+    </header>
+
+    <!-- WALLET -->
+    <section class="wallet-panel" aria-label="Saldo dan coin PLAYVERSE">
+
+      <div class="wallet-heading">
+        <div>
+          <span class="wallet-eyebrow">MY WALLET</span>
+          <h1>Wallet Overview</h1>
+        </div>
+        <span class="wallet-mark">PV</span>
+      </div>
+
+      <div class="wallet-balances">
+
+        <article class="balance-card">
+          <div class="balance-label">
+            <span class="balance-symbol">Rp</span>
+            Saldo
+          </div>
+          <strong id="walletBalance">Rp 0</strong>
+          <small>Saldo akun</small>
+        </article>
+
+        <article class="balance-card coin-card">
+          <div class="balance-label">
+            <span class="coin-symbol">✦</span>
+            PLAYVERSE Coin
+          </div>
+          <strong id="walletCoins">0 <em>Coins</em></strong>
+          <small>Koin untuk aktivitas PLAYVERSE</small>
+        </article>
+
+      </div>
+
+      <div class="wallet-actions">
+        <a href="topup.html" class="wallet-button">
+          ＋ Top Up Saldo
+        </a>
+
+        <a href="history.html" class="wallet-button wallet-button-light">
+          Riwayat <span>→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- QUICK ACTIONS -->
+    <section class="quick-actions" aria-label="Menu utama">
+
+      <a href="auction.html" class="action">
+        <span class="action-icon">🔨</span>
+        <span>Auction</span>
+      </a>
+
+      <a href="market.html" class="action">
+        <span class="action-icon">🛒</span>
+        <span>Item Market</span>
+      </a>
+
+      <a href="gacha.html" class="action">
+        <span class="action-icon">🎁</span>
+        <span>Gacha</span>
+      </a>
+
+      <a href="top up.html" class="action">
+        <span class="action-icon">🎮</span>
+        <span>Top Up</span>
+      </a>
+
+      <a href="daily-reward.html" class="action">
+        <span class="action-icon">🗓️</span>
+        <span>Daily Reward</span>
+      </a>
+
+      <a href="interactive-story.html" class="action">
+        <span class="action-icon">📖</span>
+        <span>Interactive Story</span>
+      </a>
+
+    </section>
+
+    <!-- CONTINUE WATCHING -->
+    <section class="section continue-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">PICK UP WHERE YOU LEFT OFF</p>
+          <h2>Continue Watching</h2>
+        </div>
+
+        <a href="drama.html" class="text-link">
+          See all <span>→</span>
+        </a>
+      </div>
+
+      <article class="continue-card">
+
+        <div class="poster poster-main">
+          <img
+            src="petani.jpeg"
+            alt="Poster Dari Petani Jadi Suami Sang Permaisuri"
+          />
+
+          <span class="poster-tag">DRAMAHITS ORIGINAL</span>
+
+          <strong>
+            DARI PETANI<br />
+            JADI SUAMI<br />
+            SANG PERMAISURI
+          </strong>
+
+          <small>SEASON 01</small>
+        </div>
+
+        <div class="continue-info">
+          <h3>Dari Petani Jadi Suami Sang Permaisuri</h3>
+
+          <p class="episode">
+            Episode 10 · 70% completed
+          </p>
+
+          <div class="progress-track">
+            <span style="width:70%"></span>
+          </div>
+
+          <a href="watch.html" class="continue-button">
+            <span>▶</span> Continue
+          </a>
+        </div>
+
+      </article>
+    </section>
+
+    <!-- POPULAR DRAMA -->
+    <section class="section popular-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">TRENDING NOW</p>
+          <h2>Popular Drama China</h2>
+        </div>
+
+        <a href="drama.html" class="text-link">
+          See all <span>→</span>
+        </a>
+      </div>
+
+      <div class="drama-grid">
+
+        <!-- DRAMA 1 -->
+        <a
+          href="drama-detail.html?title=Kembalinya%20Sang%20Pewaris"
+          class="drama-card"
+        >
+          <div class="poster poster-one">
+            <img
+              src="kembalinya sang pewaris.jpg"
+              alt="Poster Kembalinya Sang Pewaris"
+            />
+
+            <span>THE<br />HEIR</span>
+            <b>KEMBALINYA<br />SANG PEWARIS</b>
+          </div>
+
+          <strong>Kembalinya Sang Pewaris</strong>
+          <small>Romance · Revenge</small>
+        </a>
+
+        <!-- DRAMA 2 -->
+        <a
+          href="drama-detail.html?title=Istriku%20Tiga"
+          class="drama-card"
+        >
+          <div class="poster poster-two">
+            <img
+              src="dracin(1).jpeg"
+              alt="Poster Istriku Tiga, Takdirku Gila"
+            />
+
+            <span>THREE<br />DESTINIES</span>
+            <b>ISTRIKU TIGA,<br />TAKDIRKU GILA</b>
+          </div>
+
+          <strong>Istriku Tiga, Takdirku Gila</strong>
+          <small>Comedy · Romance</small>
+        </a>
+
+        <!-- DRAMA 3 -->
+        <a
+          href="drama-detail.html?title=Satu%20Dewa%20Perang"
+          class="drama-card"
+        >
+          <div class="poster poster-three">
+            <img
+              src="satu raja.webp"
+              alt="Poster Satu Dewa Perang Tujuh Ratu"
+            />
+
+            <span>THE<br />WAR GOD</span>
+            <b>SATU DEWA PERANG<br />TUJUH RATU</b>
+          </div>
+
+          <strong>Satu Dewa Perang Tujuh Ratu</strong>
+          <small>Action · Fantasy</small>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav" aria-label="Navigasi utama">
+
+      <a href="index.html" class="nav-item active">
+        <span>⌂</span>
+        <small>Home</small>
+      </a>
+
+      <a href="drama.html" class="nav-item">
+        <span>▣</span>
+        <small>Drama</small>
+      </a>
+
+      <a href="playverse.html" class="nav-item playverse-nav">
+        <span>✦</span>
+        <small>Playverse</small>
+      </a>
+
+      <a href="market.html" class="nav-item">
+        <span>▦</span>
+        <small>Market</small>
+      </a>
+
+      <a href="profile.html" class="nav-item">
+        <span>♙</span>
+        <small>Profile</small>
+      </a>
+
+    </nav>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

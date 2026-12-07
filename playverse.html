@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playverse — PLAYVERSE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="playverse.css">
+</head>
+<body>
+
+  <div class="page-shell">
+
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">P</span>
+        PLAYVERSE
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="drama.html">Drama</a>
+        <a href="playverse.html" class="active">Playverse</a>
+        <a href="market.html">Market</a>
+      </nav>
+
+      <div class="top-actions">
+        <div class="coin-pill">
+          <span>◈</span>
+          <strong id="headerCoins">0</strong>
+          <small>Coins</small>
+        </div>
+        <a href="profile.html" class="profile-button">U</a>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="welcome-section">
+        <div class="welcome-content">
+          <span class="section-eyebrow">YOUR GAMING UNIVERSE</span>
+          <h1>Welcome to<br><span>Playverse.</span></h1>
+          <p>
+            Satu dunia, banyak petualangan. Mainkan game favoritmu,
+            selesaikan misi, dan raih hadiah eksklusif.
+          </p>
+
+          <div class="welcome-buttons">
+            <a href="#featuredGames" class="btn-primary">Jelajahi Game <span>↗</span></a>
+            <a href="#dailyMissions" class="btn-outline">Lihat Misi</a>
+          </div>
+        </div>
+
+        <div class="welcome-visual">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="visual-core">
+            <span class="core-symbol">P</span>
+          </div>
+          <div class="floating-card floating-card-one">
+            <span class="float-icon">⚔</span>
+            <div>
+              <strong>Game On!</strong>
+              <small>Ready to play</small>
+            </div>
+          </div>
+          <div class="floating-card floating-card-two">
+            <span class="float-icon">✦</span>
+            <div>
+              <strong>Earn Rewards</strong>
+              <small>Play & collect</small>
+            </div>
+          </div>
+          <div class="visual-caption">PLAY • COMPETE • REWARD</div>
+        </div>
+      </section>
+
+      <!-- PLAYER OVERVIEW -->
+      <section class="player-overview">
+        <div class="player-card">
+          <div class="player-avatar">U</div>
+          <div class="player-info">
+            <span>PLAYER ACCOUNT</span>
+            <h2>Player One</h2>
+            <p>Member PLAYVERSE</p>
+          </div>
+          <div class="player-level">
+            <span>PLAYER LEVEL</span>
+            <strong>LV. <b id="playerLevel">05</b></strong>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon lime-icon">◈</div>
+          <div>
+            <span>MY COINS</span>
+            <strong id="overviewCoins">0</strong>
+            <small>Available balance</small>
+          </div>
+          <a href="topup.html" class="stat-link">+</a>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon purple-icon">✦</div>
+          <div>
+            <span>TOTAL XP</span>
+            <strong id="totalXP">350</strong>
+            <small>Experience points</small>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon orange-icon">♜</div>
+          <div>
+            <span>GAMES PLAYED</span>
+            <strong id="gamesPlayed">12</strong>
+            <small>All-time activity</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED GAMES -->
+      <section class="content-section" id="featuredGames">
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow">CHOOSE YOUR ADVENTURE</span>
+            <h2>Featured Games</h2>
+            <p>Temukan permainan dan mulai petualanganmu.</p>
+          </div>
+          <a href="#allGames" class="text-link">Lihat Semua ↗</a>
+        </div>
+
+        <div class="featured-grid">
+
+          <article class="featured-game game-rpg">
+            <div class="game-topline">
+              <span class="game-tag">FEATURED</span>
+              <span class="game-rating">★ 4.9</span>
+            </div>
+            <div class="game-art">
+              <div class="game-emblem">⚔</div>
+              <span class="art-label">LEGENDS<br>OF REALM</span>
+            </div>
+            <div class="game-content">
+              <div class="game-category">RPG · ADVENTURE</div>
+              <h3>Legends of Realm</h3>
+              <p>Jelajahi dunia fantasi, kumpulkan senjata, dan kalahkan monster legendaris.</p>
+              <button class="game-play-button" data-game="Legends of Realm">
+                Play Now <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="featured-game game-racing">
+            <div class="game-topline">
+              <span class="game-tag">POPULAR</span>
+              <span class="game-rating">★ 4.8</span>
+            </div>
+            <div class="game-art">
+              <div class="game-emblem">🏎</div>
+              <span class="art-label">NEON<br>RUSH</span>
+            </div>
+            <div class="game-content">
+              <div class="game-category">RACING · COMPETITIVE</div>
+              <h3>Neon Rush</h3>
+              <p>Pacuan kecepatan di kota futuristik. Jadilah pembalap nomor satu.</p>
+              <button class="game-play-button" data-game="Neon Rush">
+                Play Now <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="featured-game game-strategy">
+            <div class="game-topline">
+              <span class="game-tag">NEW RELEASE</span>
+              <span class="game-rating">★ 4.7</span>
+            </div>
+            <div class="game-art">
+              <div class="game-emblem">♜</div>
+              <span class="art-label">KINGDOM<br>TACTICS</span>
+            </div>
+            <div class="game-content">
+              <div class="game-category">STRATEGY · TACTICAL</div>
+              <h3>Kingdom Tactics</h3>
+              <p>Bangun kerajaan, susun strategi, dan taklukkan wilayah lawan.</p>
+              <button class="game-play-button" data-game="Kingdom Tactics">
+                Play Now <span>↗</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- DAILY MISSIONS -->
+      <section class="content-section" id="dailyMissions">
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow">PLAY EVERY DAY</span>
+            <h2>Daily Missions</h2>
+            <p>Selesaikan misi dan dapatkan hadiah menarik.</p>
+          </div>
+          <span class="reset-label">DAILY QUEST</span>
+        </div>
+
+        <div class="mission-layout">
+          <div class="mission-list" id="missionList"></div>
+
+          <aside class="mission-reward-card">
+            <div class="reward-glow"></div>
+            <span class="reward-label">DAILY BONUS</span>
+            <div class="reward-icon">🎁</div>
+            <h3>Complete Your<br>Daily Goals</h3>
+            <p>Selesaikan seluruh misi harian untuk mengumpulkan lebih banyak hadiah.</p>
+            <div class="reward-total">
+              <span>Total Rewards</span>
+              <strong>+250 <small>Coins</small></strong>
+            </div>
+            <div class="reward-progress">
+              <div class="reward-progress-track">
+                <div id="missionProgress" class="reward-progress-fill"></div>
+              </div>
+              <span id="missionProgressText">0 / 4 Completed</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ALL GAMES -->
+      <section class="content-section" id="allGames">
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow">EXPLORE MORE</span>
+            <h2>Game Library</h2>
+            <p>Pilih genre permainan sesuai gaya bermainmu.</p>
+          </div>
+        </div>
+
+        <div class="library-toolbar">
+          <div class="library-filters" id="libraryFilters">
+            <button class="library-filter active" data-filter="All">All Games</button>
+            <button class="library-filter" data-filter="RPG">RPG</button>
+            <button class="library-filter" data-filter="Action">Action</button>
+            <button class="library-filter" data-filter="Casual">Casual</button>
+            <button class="library-filter" data-filter="Strategy">Strategy</button>
+          </div>
+          <input type="search" id="gameSearch" placeholder="Cari game...">
+        </div>
+
+        <div class="library-grid" id="libraryGrid"></div>
+        <div class="empty-state" id="gameEmpty" hidden>
+          <h3>Game tidak ditemukan</h3>
+          <p>Coba nama atau kategori game lainnya.</p>
+        </div>
+      </section>
+
+      <!-- LEADERBOARD -->
+      <section class="content-section leaderboard-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-eyebrow">THE BEST PLAYERS</span>
+            <h2>Leaderboard</h2>
+            <p>Pemain dengan XP tertinggi minggu ini.</p>
+          </div>
+          <span class="weekly-label">WEEKLY RANKING</span>
+        </div>
+
+        <div class="leaderboard">
+          <div class="leaderboard-header">
+            <span>RANK</span>
+            <span>PLAYER</span>
+            <span>LEVEL</span>
+            <span>TOTAL XP</span>
+          </div>
+
+          <div class="leader-row top-player">
+            <span class="rank rank-gold">01</span>
+            <div class="leader-user">
+              <div class="leader-avatar avatar-gold">A</div>
+              <div><strong>Akira</strong><small>Legendary Player</small></div>
+            </div>
+            <span class="leader-level">LV. 42</span>
+            <strong class="leader-xp">28,450 XP</strong>
+          </div>
+
+          <div class="leader-row">
+            <span class="rank rank-silver">02</span>
+            <div class="leader-user">
+              <div class="leader-avatar avatar-silver">R</div>
+              <div><strong>Raven</strong><small>Elite Player</small></div>
+            </div>
+            <span class="leader-level">LV. 38</span>
+            <strong class="leader-xp">24,890 XP</strong>
+          </div>
+
+          <div class="leader-row">
+            <span class="rank rank-bronze">03</span>
+            <div class="leader-user">
+              <div class="leader-avatar avatar-bronze">Z</div>
+              <div><strong>Zenitsu</strong><small>Pro Player</small></div>
+            </div>
+            <span class="leader-level">LV. 35</span>
+            <strong class="leader-xp">21,300 XP</strong>
+          </div>
+
+          <div class="leader-row">
+            <span class="rank">04</span>
+            <div class="leader-user">
+              <div class="leader-avatar">M</div>
+              <div><strong>Moonlight</strong><small>Active Player</small></div>
+            </div>
+            <span class="leader-level">LV. 31</span>
+            <strong class="leader-xp">18,750 XP</strong>
+          </div>
+
+          <div class="leader-row">
+            <span class="rank">05</span>
+            <div class="leader-user">
+              <div class="leader-avatar">K</div>
+              <div><strong>Kuro</strong><small>Active Player</small></div>
+            </div>
+            <span class="leader-level">LV. 29</span>
+            <strong class="leader-xp">16,200 XP</strong>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">P</span>
+        PLAYVERSE
+      </a>
+      <p>Your universe. Your game. Your story.</p>
+      <span>© 2026 PLAYVERSE</span>
+    </footer>
+
+  </div>
+
+  <nav class="mobile-nav">
+    <a href="index.html"><span>⌂</span>Home</a>
+    <a href="drama.html"><span>▣</span>Drama</a>
+    <a href="playverse.html" class="active"><span>✦</span>Playverse</a>
+    <a href="market.html"><span>◈</span>Market</a>
+    <a href="profile.html"><span>◉</span>Profile</a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="playverse.js"></script>
+</body>
+</html>

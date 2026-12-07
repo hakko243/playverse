@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAYVERSE — Gacha</title>
+  <link rel="stylesheet" href="gacha.css">
+</head>
+<body>
+
+  <main class="gacha-shell">
+
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">PV</span>
+        PLAYVERSE
+      </a>
+
+      <nav class="top-links">
+        <a href="index.html">Home</a>
+        <a href="auction.html">Auction</a>
+        <a href="market.html">Market</a>
+        <a href="gacha.html" class="active">Gacha</a>
+      </nav>
+
+      <div class="wallet-chip">
+        <span>✦</span>
+        <strong id="coinBalance">0</strong>
+        <small>Coins</small>
+        <a href="topup.html">+</a>
+      </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="gacha-hero">
+      <div class="hero-content">
+        <span class="eyebrow">LIMITED GACHA EVENT</span>
+        <h1>LEGENDS<br><span>AWAKEN.</span></h1>
+        <p>
+          Kumpulkan karakter legendaris, senjata langka,
+          dan temukan kekuatan terhebat di PLAYVERSE.
+        </p>
+
+        <div class="event-tags">
+          <span>✦ LIMITED BANNER</span>
+          <span>MYTHIC DROP</span>
+        </div>
+
+        <div class="banner-countdown">
+          <small>EVENT BANNER</small>
+          <strong>LEGENDARY COLLECTION</strong>
+          <span>Limited Collection · Season 01</span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <div class="hero-character">⚔️</div>
+        <div class="hero-orb orb-one">✦</div>
+        <div class="hero-orb orb-two">◆</div>
+        <div class="hero-orb orb-three">✧</div>
+        <div class="hero-caption">01 / LEGENDS AWAKEN</div>
+      </div>
+    </section>
+
+    <!-- GACHA CONTROLS -->
+    <section class="summon-section">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SUMMON PORTAL</span>
+          <h2>Choose Your Summon</h2>
+          <p>Gunakan PLAYVERSE Coin untuk membuka hadiah acak.</p>
+        </div>
+        <div class="summon-status">
+          <span class="status-dot"></span>
+          PORTAL ACTIVE
+        </div>
+      </div>
+
+      <div class="summon-grid">
+
+        <article class="summon-card">
+          <div class="summon-icon">✦</div>
+          <span class="summon-label">SINGLE SUMMON</span>
+          <h3>One Pull</h3>
+          <p>Buka satu hadiah secara acak.</p>
+
+          <div class="summon-price">
+            <span>✦</span> 100 <small>Coins</small>
+          </div>
+
+          <button class="summon-button" id="singlePull">
+            Summon x1
+          </button>
+        </article>
+
+        <article class="summon-card featured">
+          <span class="popular-tag">BEST VALUE</span>
+          <div class="summon-icon">✧</div>
+          <span class="summon-label">MULTI SUMMON</span>
+          <h3>Ten Pull</h3>
+          <p>Buka sepuluh hadiah sekaligus dengan harga spesial.</p>
+
+          <div class="summon-price">
+            <span>✦</span> 900 <small>Coins</small>
+            <del>1.000</del>
+          </div>
+
+          <button class="summon-button" id="tenPull">
+            Summon x10
+          </button>
+        </article>
+
+      </div>
+
+      <p class="summon-note">
+        * Hasil summon bersifat acak. Pastikan saldo koin mencukupi.
+      </p>
+    </section>
+
+    <!-- DROP RATE -->
+    <section class="drop-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PROBABILITY SYSTEM</span>
+          <h2>Drop Rate</h2>
+          <p>Peluang mendapatkan hadiah berdasarkan rarity.</p>
+        </div>
+      </div>
+
+      <div class="drop-grid">
+        <div class="drop-card mythic">
+          <span class="rarity-symbol">✧</span>
+          <strong>1%</strong>
+          <small>MYTHIC</small>
+        </div>
+
+        <div class="drop-card legendary">
+          <span class="rarity-symbol">♛</span>
+          <strong>4%</strong>
+          <small>LEGENDARY</small>
+        </div>
+
+        <div class="drop-card epic">
+          <span class="rarity-symbol">◆</span>
+          <strong>10%</strong>
+          <small>EPIC</small>
+        </div>
+
+        <div class="drop-card rare">
+          <span class="rarity-symbol">✦</span>
+          <strong>25%</strong>
+          <small>RARE</small>
+        </div>
+
+        <div class="drop-card common">
+          <span class="rarity-symbol">●</span>
+          <strong>60%</strong>
+          <small>COMMON</small>
+        </div>
+      </div>
+
+      <div class="pity-info">
+        <div class="pity-icon">♛</div>
+        <div>
+          <strong>Epic Guarantee</strong>
+          <p>Jika belum mendapatkan Epic atau lebih tinggi dalam 20 pull, pull berikutnya dijamin Epic atau lebih tinggi.</p>
+        </div>
+        <div class="pity-counter">
+          <strong id="pityCount">0/20</strong>
+          <small>PITY</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section class="collection-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">GACHA COLLECTION</span>
+          <h2>Featured Rewards</h2>
+          <p>Hadiah yang tersedia pada banner saat ini.</p>
+        </div>
+      </div>
+
+      <div class="reward-grid" id="rewardGrid"></div>
+    </section>
+
+    <!-- INVENTORY -->
+    <section class="inventory-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR COLLECTION</span>
+          <h2>My Inventory</h2>
+          <p>Hadiah yang sudah berhasil kamu dapatkan.</p>
+        </div>
+        <span class="inventory-count" id="inventoryCount">0 Items</span>
+      </div>
+
+      <div class="inventory-grid" id="inventoryGrid">
+        <div class="empty-inventory">
+          <span>🎒</span>
+          <strong>Inventory masih kosong</strong>
+          <p>Mulai summon untuk mendapatkan item pertamamu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="history-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">RECENT ACTIVITY</span>
+          <h2>Gacha History</h2>
+          <p>Riwayat hadiah yang baru saja kamu dapatkan.</p>
+        </div>
+      </div>
+
+      <div class="history-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Reward</th>
+              <th>Rarity</th>
+              <th>Waktu</th>
+            </tr>
+          </thead>
+          <tbody id="historyTable">
+            <tr>
+              <td colspan="3" class="empty-history">
+                Belum ada riwayat summon.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <strong>PLAYVERSE</strong>
+      <span>Discover. Collect. Conquer.</span>
+    </footer>
+
+  </main>
+
+  <!-- RESULT MODAL -->
+  <div class="result-overlay" id="resultOverlay">
+    <div class="result-modal">
+      <button class="result-close" id="closeResult">×</button>
+
+      <span class="eyebrow">SUMMON COMPLETE</span>
+      <h2 id="resultTitle">Your Rewards</h2>
+      <p class="result-subtitle">Inilah hadiah yang berhasil kamu dapatkan.</p>
+
+      <div class="result-grid" id="resultGrid"></div>
+
+      <button class="summon-button result-button" id="resultConfirm">
+        Awesome!
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="gacha.js"></script>
+</body>
+</html>

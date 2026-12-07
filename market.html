@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAYVERSE — Item Market</title>
+  <link rel="stylesheet" href="market.css">
+</head>
+<body>
+
+  <main class="market-shell">
+
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">PV</span>
+        <span>PLAYVERSE</span>
+      </a>
+
+      <div class="top-links">
+        <a href="index.html">Home</a>
+        <a href="auction.html">Auction</a>
+        <a href="market.html" class="active">Market</a>
+      </div>
+
+      <div class="user-area">
+        <span class="user-avatar">U</span>
+        <span>User</span>
+      </div>
+    </header>
+
+    <section class="market-hero">
+      <div class="hero-content">
+        <span class="eyebrow">PLAYER TRADING CENTER</span>
+        <h1>Item <span>Market.</span></h1>
+        <p>
+          Temukan item terbaik, pantau harga pasar, dan jual item
+          milikmu kepada pemain lain.
+        </p>
+
+        <div class="hero-actions">
+          <button class="primary-button" id="openSellButton">
+            ＋ Jual Item
+          </button>
+          <a href="#marketItems" class="secondary-button">
+            Jelajahi Market ↓
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="floating-item">⚔️</div>
+        <div class="floating-item second">🛡️</div>
+        <div class="floating-item third">💎</div>
+        <div class="decoration-circle"></div>
+      </div>
+    </section>
+
+    <!-- MARKET OVERVIEW -->
+    <section class="market-overview">
+      <article class="overview-card">
+        <div class="overview-top">
+          <span>Total Listing</span>
+          <span class="overview-icon">▤</span>
+        </div>
+        <strong id="totalListings">0</strong>
+        <small>Listing aktif di market</small>
+      </article>
+
+      <article class="overview-card">
+        <div class="overview-top">
+          <span>Total Item Tersedia</span>
+          <span class="overview-icon">◈</span>
+        </div>
+        <strong id="totalStock">0</strong>
+        <small>Jumlah stok seluruh penjual</small>
+      </article>
+
+      <article class="overview-card">
+        <div class="overview-top">
+          <span>Jenis Item</span>
+          <span class="overview-icon">✦</span>
+        </div>
+        <strong id="totalTypes">0</strong>
+        <small>Jenis item yang diperdagangkan</small>
+      </article>
+    </section>
+
+    <!-- LIVE MARKET -->
+    <section class="live-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MARKET MONITOR</span>
+          <h2>Live Market Price</h2>
+          <p>Pantau perubahan harga berdasarkan listing pemain.</p>
+        </div>
+
+        <div class="live-status">
+          <span class="live-dot"></span>
+          LIVE SIMULATION
+        </div>
+      </div>
+
+      <div class="price-grid" id="priceGrid">
+        <!-- Diisi melalui JavaScript -->
+      </div>
+    </section>
+
+    <!-- ITEM MARKET -->
+    <section class="items-section" id="marketItems">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PLAYER MARKETPLACE</span>
+          <h2>Jual Beli Item</h2>
+          <p>Temukan item yang kamu butuhkan dari pemain lain.</p>
+        </div>
+
+        <button class="primary-button desktop-sell" id="openSellButton2">
+          ＋ Tambah Listing
+        </button>
+      </div>
+
+      <div class="market-toolbar">
+        <div class="market-search">
+          <span>⌕</span>
+          <input
+            type="search"
+            id="marketSearch"
+            placeholder="Cari nama item..."
+          >
+        </div>
+
+        <div class="category-filter" id="categoryFilter">
+          <button class="filter-button active" data-category="Semua">Semua</button>
+          <button class="filter-button" data-category="Weapon">⚔ Weapon</button>
+          <button class="filter-button" data-category="Armor">🛡 Armor</button>
+          <button class="filter-button" data-category="Accessory">💎 Accessory</button>
+          <button class="filter-button" data-category="Material">📦 Material</button>
+        </div>
+
+        <select id="sortSelect" class="sort-select">
+          <option value="newest">Terbaru</option>
+          <option value="lowest">Harga Terendah</option>
+          <option value="highest">Harga Tertinggi</option>
+          <option value="stock">Stok Terbanyak</option>
+        </select>
+      </div>
+
+      <div class="item-grid" id="itemGrid">
+        <!-- Item diisi JavaScript -->
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div>🔎</div>
+        <h3>Item tidak ditemukan</h3>
+        <p>Coba gunakan kata kunci atau kategori lain.</p>
+      </div>
+
+    </section>
+
+    <!-- SELLER ACTIVITY -->
+    <section class="activity-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR MARKET ACTIVITY</span>
+          <h2>Aktivitas Listing</h2>
+          <p>Daftar item yang kamu jual di market.</p>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Harga</th>
+              <th>Stok</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="myListings">
+            <!-- Diisi JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="market-footer">
+      <strong>PLAYVERSE</strong>
+      <span>Trade smart. Play more.</span>
+    </footer>
+
+  </main>
+
+  <!-- SELL ITEM MODAL -->
+  <div class="modal-overlay" id="sellModal">
+    <div class="modal">
+      <div class="modal-heading">
+        <div>
+          <span class="eyebrow">SELL YOUR ITEM</span>
+          <h2>Tambah Listing</h2>
+        </div>
+        <button class="close-button" id="closeSellButton">×</button>
+      </div>
+
+      <form id="sellForm">
+
+        <label for="sellerName">Nama Penjual</label>
+        <input
+          id="sellerName"
+          type="text"
+          value="User"
+          maxlength="24"
+          required
+        >
+
+        <label for="itemName">Nama Item</label>
+        <input
+          id="itemName"
+          type="text"
+          placeholder="Contoh: Dragon Sword"
+          maxlength="35"
+          required
+        >
+
+        <label for="itemCategory">Kategori Item</label>
+        <select id="itemCategory" required>
+          <option value="Weapon">Weapon</option>
+          <option value="Armor">Armor</option>
+          <option value="Accessory">Accessory</option>
+          <option value="Material">Material</option>
+        </select>
+
+        <label for="itemPrice">Harga Jual (Rp)</label>
+        <input
+          id="itemPrice"
+          type="number"
+          min="1"
+          step="1"
+          placeholder="Contoh: 150000"
+          required
+        >
+
+        <label for="itemStock">Jumlah Stok</label>
+        <input
+          id="itemStock"
+          type="number"
+          min="1"
+          max="9999"
+          step="1"
+          placeholder="Contoh: 5"
+          required
+        >
+
+        <label for="itemDescription">Deskripsi Item</label>
+        <textarea
+          id="itemDescription"
+          rows="3"
+          maxlength="180"
+          placeholder="Jelaskan detail item yang kamu jual..."
+        ></textarea>
+
+        <div class="price-hint" id="priceHint">
+          Harga pasar akan dihitung setelah listing dibuat.
+        </div>
+
+        <button type="submit" class="primary-button submit-button">
+          Publikasikan Listing
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- BUY ITEM MODAL -->
+  <div class="modal-overlay" id="buyModal">
+    <div class="modal buy-modal">
+      <div class="modal-heading">
+        <div>
+          <span class="eyebrow">BUY ITEM</span>
+          <h2>Konfirmasi Pembelian</h2>
+        </div>
+        <button class="close-button" id="closeBuyButton">×</button>
+      </div>
+
+      <div id="buyDetails"></div>
+
+      <form id="buyForm">
+        <input type="hidden" id="buyListingId">
+
+        <label for="buyQuantity">Jumlah Pembelian</label>
+        <input
+          type="number"
+          id="buyQuantity"
+          min="1"
+          value="1"
+          required
+        >
+
+        <div class="purchase-total">
+          <span>Total Pembayaran</span>
+          <strong id="purchaseTotal">Rp0</strong>
+        </div>
+
+        <button type="submit" class="primary-button submit-button">
+          Konfirmasi Beli
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="market.js"></script>
+</body>
+</html>

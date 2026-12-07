@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAYVERSE — Auction</title>
+  <link rel="stylesheet" href="auction.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="auction-app">
+
+  <header class="auction-header">
+    <a href="index.html" class="back-button">←</a>
+    <div class="header-title">
+      <span>PLAYVERSE MARKETPLACE</span>
+      <h1>Auction Center</h1>
+    </div>
+    <div class="user-avatar">U</div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="auction-hero">
+      <div>
+        <span class="hero-label">PLAYVERSE EXCLUSIVE</span>
+        <h2>Bid. Win. <span>Own It.</span></h2>
+        <p>Temukan item langka dan menangkan lelang favoritmu.</p>
+        <a href="#liveAuction" class="hero-button">Explore Live Auction →</a>
+      </div>
+      <div class="hero-visual">🔨</div>
+    </section>
+
+    <!-- STATISTIC -->
+    <section class="auction-stats">
+      <article class="stat-card">
+        <span>🔴 Live Auctions</span>
+        <strong id="liveCount">03</strong>
+        <small>Sedang berlangsung</small>
+      </article>
+
+      <article class="stat-card">
+        <span>🏆 Total Winners</span>
+        <strong>128</strong>
+        <small>Pemenang lelang</small>
+      </article>
+
+      <article class="stat-card">
+        <span>💰 Total Transactions</span>
+        <strong>2.4K</strong>
+        <small>Transaksi berhasil</small>
+      </article>
+    </section>
+
+    <!-- LIVE AUCTION -->
+    <section class="auction-section" id="liveAuction">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-label">DON'T MISS OUT</span>
+          <h2>Live Auction <span class="live-dot"></span></h2>
+        </div>
+        <span class="live-badge">● LIVE NOW</span>
+      </div>
+
+      <div class="auction-grid">
+
+        <!-- ITEM 1 -->
+        <article class="auction-card"
+          data-id="1"
+          data-price="150000"
+          data-minimum="5000"
+          data-duration="1800">
+
+          <div class="item-image image-one">
+            <span class="item-tag">RARE ITEM</span>
+            <span class="item-emoji">⚔️</span>
+          </div>
+
+          <div class="item-content">
+            <div class="item-category">GAME ITEM · WEAPON</div>
+            <h3>Legendary Dragon Sword</h3>
+            <p class="item-description">Senjata legendaris dengan koleksi terbatas.</p>
+
+            <div class="bid-info">
+              <div>
+                <small>Current Bid</small>
+                <strong class="current-bid">Rp 150.000</strong>
+              </div>
+              <div class="timer-box">
+                <small>Ends In</small>
+                <strong class="countdown">00:30:00</strong>
+              </div>
+            </div>
+
+            <div class="bidder-info">
+              <span>👤 Highest bidder</span>
+              <strong class="highest-bidder">Player_01</strong>
+            </div>
+
+            <button class="bid-button">Place a Bid →</button>
+          </div>
+        </article>
+
+        <!-- ITEM 2 -->
+        <article class="auction-card"
+          data-id="2"
+          data-price="85000"
+          data-minimum="5000"
+          data-duration="1200">
+
+          <div class="item-image image-two">
+            <span class="item-tag">EPIC ITEM</span>
+            <span class="item-emoji">👑</span>
+          </div>
+
+          <div class="item-content">
+            <div class="item-category">GAME ITEM · SKIN</div>
+            <h3>Royal Golden Crown</h3>
+            <p class="item-description">Skin eksklusif untuk kolektor sejati.</p>
+
+            <div class="bid-info">
+              <div>
+                <small>Current Bid</small>
+                <strong class="current-bid">Rp 85.000</strong>
+              </div>
+              <div class="timer-box">
+                <small>Ends In</small>
+                <strong class="countdown">00:20:00</strong>
+              </div>
+            </div>
+
+            <div class="bidder-info">
+              <span>👤 Highest bidder</span>
+              <strong class="highest-bidder">Gamer_88</strong>
+            </div>
+
+            <button class="bid-button">Place a Bid →</button>
+          </div>
+        </article>
+
+        <!-- ITEM 3 -->
+        <article class="auction-card"
+          data-id="3"
+          data-price="250000"
+          data-minimum="10000"
+          data-duration="900">
+
+          <div class="item-image image-three">
+            <span class="item-tag">MYTHIC ITEM</span>
+            <span class="item-emoji">🐉</span>
+          </div>
+
+          <div class="item-content">
+            <div class="item-category">GAME ITEM · CHARACTER</div>
+            <h3>Mythic Dragon Character</h3>
+            <p class="item-description">Karakter langka dengan desain eksklusif.</p>
+
+            <div class="bid-info">
+              <div>
+                <small>Current Bid</small>
+                <strong class="current-bid">Rp 250.000</strong>
+              </div>
+              <div class="timer-box">
+                <small>Ends In</small>
+                <strong class="countdown">00:15:00</strong>
+              </div>
+            </div>
+
+            <div class="bidder-info">
+              <span>👤 Highest bidder</span>
+              <strong class="highest-bidder">DragonX</strong>
+            </div>
+
+            <button class="bid-button">Place a Bid →</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- UPCOMING -->
+    <section class="auction-section upcoming-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-label">COMING SOON</span>
+          <h2>Upcoming Auction</h2>
+        </div>
+        <span class="upcoming-label">NEXT EVENT</span>
+      </div>
+
+      <div class="upcoming-card">
+        <div class="upcoming-icon">💎</div>
+        <div class="upcoming-info">
+          <span>LEGENDARY COLLECTION</span>
+          <h3>Diamond Mystery Box</h3>
+          <p>Lelang eksklusif segera dimulai.</p>
+        </div>
+        <div class="upcoming-time">
+          <small>Starts In</small>
+          <strong>COMING SOON</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- BID HISTORY -->
+    <section class="auction-section history-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-label">YOUR ACTIVITY</span>
+          <h2>Recent Bid Activity</h2>
+        </div>
+      </div>
+
+      <div class="history-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Bidder</th>
+              <th>Bid Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="bidHistory">
+            <tr>
+              <td>Legendary Dragon Sword</td>
+              <td>Player_01</td>
+              <td>Rp 150.000</td>
+              <td><span class="status-active">Highest Bid</span></td>
+            </tr>
+            <tr>
+              <td>Royal Golden Crown</td>
+              <td>Gamer_88</td>
+              <td>Rp 85.000</td>
+              <td><span class="status-active">Highest Bid</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="auction-footer">
+    <span>© 2026 PLAYVERSE</span>
+    <span>Bid Smart. Play More.</span>
+  </footer>
+
+</div>
+
+<!-- BID MODAL -->
+<div class="modal-overlay" id="bidModal">
+  <div class="bid-modal">
+    <button class="close-modal" id="closeModal">×</button>
+
+    <span class="section-label">PLACE YOUR BID</span>
+    <h2 id="modalItemName">Item Name</h2>
+
+    <div class="modal-current">
+      <small>Current Highest Bid</small>
+      <strong id="modalCurrentBid">Rp 0</strong>
+    </div>
+
+    <label for="bidAmount">Your Bid Amount (Rp)</label>
+    <input id="bidAmount" type="number" min="1" placeholder="Masukkan penawaran">
+
+    <small id="minimumHint">Masukkan penawaran yang lebih tinggi.</small>
+
+    <button id="confirmBid" class="confirm-button">
+      Confirm Bid →
+    </button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="auction.js"></script>
+</body>
+</html>

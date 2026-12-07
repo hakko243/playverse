@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drama — PLAYVERSE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="drama.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">
+    <span class="brand-icon">PV</span>
+    <span>PLAYVERSE</span>
+  </a>
+
+  <nav class="desktop-nav">
+    <a href="index.html">Home</a>
+    <a href="drama.html" class="active">Drama</a>
+    <a href="playverse.html">Playverse</a>
+    <a href="market.html">Market</a>
+  </nav>
+
+  <div class="top-actions">
+    <div class="search-box">
+      <span>⌕</span>
+      <input type="text" id="searchInput" placeholder="Cari drama...">
+    </div>
+    <a href="profile.html" class="profile-button">U</a>
+  </div>
+</header>
+
+<main class="page-container">
+
+  <!-- HERO -->
+  <section class="hero-section">
+
+    <div class="hero-content">
+      <span class="eyebrow">PLAYVERSE ORIGINAL</span>
+
+      <h1>DARI PETANI JADI SUAMI<br> SANG PERMAISURI</h1>
+
+      <div class="hero-meta">
+        <span class="rating">★ 9.8</span>
+        <span>Romance</span>
+        <span>Comedy</span>
+        <span>24 Episode</span>
+      </div>
+
+      <p>
+     mengisahkan seorang doktor sejarah yang terlempar ke dunia kuno sebagai petani biasa, lalu bangkit menjadi penguasa setelah mengaktifkan sistem "Menikah Bikin Kuat" dan masuk ke dunia militer.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn" id="heroWatch">▶ Tonton Sekarang</button>
+        <button class="secondary-btn" id="heroDetail">Detail Drama</button>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-poster">
+        <img
+          src="petani.jpeg"
+          alt="Poster CEO yang Menyamar Menjadi Sopir"
+          onerror="this.style.display='none'; this.parentElement.classList.add('poster-fallback');"
+        >
+        <div class="hero-poster-overlay">
+          <span>PLAYVERSE ORIGINAL</span>
+          <h2>DARI PETANI <br>JADI SUAMI</h2>
+          <p>SANG PERMAISURI</p>
+        </div>
+      </div>
+
+      <div class="hero-sticker">NEW<br>EPISODE</div>
+    </div>
+
+  </section>
+
+  <!-- CONTINUE WATCHING -->
+  <section class="section" id="continueSection" hidden>
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">LANJUTKAN CERITAMU</span>
+        <h2>Continue Watching</h2>
+      </div>
+    </div>
+
+    <div class="continue-card" id="continueCard"></div>
+  </section>
+
+  <!-- DRAMA CATALOG -->
+  <section class="section catalog-section">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">EXPLORE YOUR STORY</span>
+        <h2>Drama China</h2>
+        <p>Temukan cerita favoritmu di PLAYVERSE.</p>
+      </div>
+
+      <span class="result-count" id="resultCount">6 Drama</span>
+    </div>
+
+    <div class="filter-list" id="filterList">
+      <button class="filter-btn active" data-filter="All">Semua</button>
+      <button class="filter-btn" data-filter="Romance">Romance</button>
+      <button class="filter-btn" data-filter="Action">Action</button>
+      <button class="filter-btn" data-filter="Comedy">Comedy</button>
+      <button class="filter-btn" data-filter="Fantasy">Fantasy</button>
+      <button class="filter-btn" data-filter="Thriller">Thriller</button>
+    </div>
+
+    <div class="drama-grid" id="dramaGrid"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <h3>Drama tidak ditemukan</h3>
+      <p>Coba gunakan kata pencarian atau genre lainnya.</p>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- DETAIL MODAL -->
+<div class="modal" id="dramaModal">
+  <div class="modal-content">
+
+    <button class="modal-close" id="closeModal">✕</button>
+
+    <div class="modal-banner" id="modalBanner">
+      <img id="modalPoster" src="" alt="Poster drama">
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-meta" id="modalMeta"></div>
+      <h2 id="modalTitle">Judul Drama</h2>
+      <p id="modalSynopsis"></p>
+
+      <h3>Daftar Episode</h3>
+      <div class="episode-list" id="episodeList"></div>
+
+      <div class="episode-count" id="episodeCount"></div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<footer class="footer">
+  <span>© 2026 PLAYVERSE</span>
+  <span>Every story has a universe.</span>
+</footer>
+
+<nav class="mobile-nav">
+  <a href="index.html">⌂<small>Home</small></a>
+  <a href="drama.html" class="active">▣<small>Drama</small></a>
+  <a href="playverse.html">◈<small>Playverse</small></a>
+  <a href="market.html">♧<small>Market</small></a>
+  <a href="profile.html">◉<small>Profile</small></a>
+</nav>
+
+<script src="drama.js"></script>
+</body>
+</html>
